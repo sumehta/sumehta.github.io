@@ -10,7 +10,7 @@ permalink: /
   <div class="home-intro-text">
   <h1 class="sr-only">Sneha Mehta</h1>
   <p class="home-tagline">AI Research Engineer and Writer @<a href="{{ site.substack_url }}">tech_muse</a></p>
-  <p>I am interested in developing useful and safe AI agents. I earned my Ph.D. in the Data Mining Group at Virginia Tech, advised by <a href="https://scholar.google.com/citations?user=fMJwG7MAAAAJ&hl=en">Dr. Naren Ramakrishnan</a>, with funding from an NSF Graduate Research Fellowship and a DARPA research grant.</p>
+  <p>I am interested in developing useful and safe AI. I earned my Ph.D. in the Data Mining Group at Virginia Tech, advised by <a href="https://scholar.google.com/citations?user=fMJwG7MAAAAJ&hl=en">Dr. Naren Ramakrishnan</a>, with funding from an NSF Graduate Research Fellowship and a DARPA research grant.</p>
   <p class="home-social">{% include social.html %}</p>
   </div>
 </div>
@@ -55,7 +55,7 @@ permalink: /
       <div class="timeline-body">
         <h3 class="timeline-company">{% if job.logo %}<img class="timeline-logo" src="{{ '/assets/img/logos/' | append: job.logo | relative_url }}" alt="" loading="lazy">{% endif %}{{ job.company }}</h3>
         {%- assign meta = "" | split: "" -%}{%- if job.org %}{% assign meta = meta | push: job.org %}{% endif -%}{%- if job.location %}{% assign meta = meta | push: job.location %}{% endif %}
-        {%- if meta.size > 0 %}<p class="home-meta">{{ meta | join: " &middot; " }}</p>{% endif %}
+        {%- if meta.size > 0 %}<p class="home-meta">{{ meta | join: " | " }}</p>{% endif %}
         {%- if job.domains %}
         <p class="tags">
           {%- for d in job.domains -%}
@@ -112,7 +112,7 @@ permalink: /
     </li>
     <li>
       <a href="https://doi.org/10.1145/3301275.3302301">Photo Sleuth: Combining Human Expertise and Face Recognition to Identify Historical Portraits</a>
-      <span class="home-meta">Mohanty, Thames, <strong>Mehta</strong>, Luther &mdash; ACM IUI, 2019 &middot; <strong>Best Paper Award</strong></span>
+      <span class="home-meta">Mohanty, Thames, <strong>Mehta</strong>, Luther &mdash; ACM IUI, 2019 | <strong>Best Paper Award</strong></span>
     </li>
     <li>
       <a href="https://crowd.cs.vt.edu/wp-content/uploads/2016/10/exploratory-study-human_camera_ready.pdf">An Exploratory Study of Human Performance in Image Geolocation Tasks</a>
