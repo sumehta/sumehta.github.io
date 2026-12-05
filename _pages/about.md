@@ -63,7 +63,9 @@ permalink: /
           {%- endfor -%}
         </p>
         {%- endif %}
+        {%- if job.summary %}
         <p class="timeline-summary">{{ job.summary }}</p>
+        {%- endif %}
       </div>
     </li>
     {%- endfor %}

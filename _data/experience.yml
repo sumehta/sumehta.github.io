@@ -7,33 +7,33 @@
   logo: meta.jpg
   dates: 2025
   domains: [language, vision]
-  summary: >-
-    I worked on post-training the multimodal models behind Meta AI, the assistant on
-    <a href='https://www.facebook.com/watch/?v=1611593950703542'>Ray-Ban Smart Glasses</a>
-    and <a href='https://www.meta.com/vr-glasses/'>VR</a>.
-    My focus was teaching the assistant to understand what you see and
-    turn it into the right action.
+  # summary: >-
+  #   I worked on post-training the multimodal models behind Meta AI, the assistant on
+  #   <a href='https://www.facebook.com/watch/?v=1611593950703542'>Ray-Ban Smart Glasses</a>
+  #   and <a href='https://www.meta.com/vr-glasses/'>VR</a>.
+  #   My focus was teaching the assistant to understand what you see and
+  #   turn it into the right action.
 
 - company: TikTok
   logo: tiktok.png
   dates: 2023
   domains: [vision, recsys]
-  summary: >-
-    Search & Content Understanding
+  # summary: >-
+  #   Search & Content Understanding
 
 - company: Twitter
   logo: twitter.svg
   dates: 2021
   domains: [language, recsys]
-  summary: >-
-    Content Understanding, Ranking & Personalization
+  # summary: >-
+  #   Content Understanding, Ranking & Personalization
 
 - company: Netflix
   logo: netflix.png
   dates: 2018 & 2019
   domains: [language]
-  summary: >-
-    Machine Translation & Localization
+  # summary: >-
+  #   Machine Translation & Localization
 
 - company: Virginia Tech
   logo: vt.png
@@ -57,5 +57,5 @@
   logo: dreamworks.png
   dates: 2014
   domains: [graphics]
-  summary: >-
-    Pipeline & Layout TD on <em>Penguins of Madagascar</em>.
+  # summary: >-
+  #   Pipeline & Layout TD on <em>Penguins of Madagascar</em>.
